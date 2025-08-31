@@ -1,0 +1,6215 @@
+{
+  "moves": [
+    {
+      "moveNumber": 1,
+      "move": "e2e4",
+      "player": "white",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "bestMove": {
+        "rank": 1,
+        "depth": 23,
+        "score": {
+          "type": "cp",
+          "value": 29
+        },
+        "moves": [
+          {
+            "from": "e2",
+            "to": "e4"
+          },
+          {
+            "from": "c7",
+            "to": "c5"
+          },
+          {
+            "from": "g1",
+            "to": "f3"
+          },
+          {
+            "from": "b8",
+            "to": "c6"
+          },
+          {
+            "from": "d2",
+            "to": "d4"
+          },
+          {
+            "from": "c5",
+            "to": "d4"
+          },
+          {
+            "from": "f3",
+            "to": "d4"
+          },
+          {
+            "from": "e7",
+            "to": "e5"
+          },
+          {
+            "from": "d4",
+            "to": "b5"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "c2",
+            "to": "c4"
+          },
+          {
+            "from": "a7",
+            "to": "a6"
+          },
+          {
+            "from": "b5",
+            "to": "c3"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "f8",
+            "to": "e7"
+          }
+        ],
+        "bestmove": "e2e4",
+        "ponder": "c7c5",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": 29
+      }
+    },
+    {
+      "moveNumber": 1,
+      "move": "e7e5",
+      "player": "black",
+      "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "bestMove": {
+        "rank": 1,
+        "depth": 24,
+        "score": {
+          "type": "cp",
+          "value": -30
+        },
+        "moves": [
+          {
+            "from": "c7",
+            "to": "c5"
+          },
+          {
+            "from": "g1",
+            "to": "f3"
+          },
+          {
+            "from": "b8",
+            "to": "c6"
+          },
+          {
+            "from": "b1",
+            "to": "c3"
+          },
+          {
+            "from": "e7",
+            "to": "e5"
+          },
+          {
+            "from": "f1",
+            "to": "c4"
+          },
+          {
+            "from": "f8",
+            "to": "e7"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "c3",
+            "to": "d5"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "c2",
+            "to": "c3"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "d2",
+            "to": "d4"
+          }
+        ],
+        "bestmove": "c7c5",
+        "ponder": "g1f3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": -30
+      }
+    },
+    {
+      "moveNumber": 2,
+      "move": "g1f3",
+      "player": "white",
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "bestMove": {
+        "rank": 1,
+        "depth": 21,
+        "score": {
+          "type": "cp",
+          "value": 31
+        },
+        "moves": [
+          {
+            "from": "g1",
+            "to": "f3"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "d2",
+            "to": "d4"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "f1",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "f3",
+            "to": "e5"
+          },
+          {
+            "from": "b8",
+            "to": "d7"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "d7",
+            "to": "e5"
+          },
+          {
+            "from": "d4",
+            "to": "e5"
+          },
+          {
+            "from": "c7",
+            "to": "c6"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "f8",
+            "to": "e7"
+          },
+          {
+            "from": "d3",
+            "to": "e4"
+          },
+          {
+            "from": "d5",
+            "to": "e4"
+          },
+          {
+            "from": "d1",
+            "to": "d8"
+          },
+          {
+            "from": "e7",
+            "to": "d8"
+          }
+        ],
+        "bestmove": "g1f3",
+        "ponder": "g8f6",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": 31
+      }
+    },
+    {
+      "moveNumber": 2,
+      "move": "b8c6",
+      "player": "black",
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+      "bestMove": {
+        "rank": 1,
+        "depth": 24,
+        "score": {
+          "type": "cp",
+          "value": -35
+        },
+        "moves": [
+          {
+            "from": "b8",
+            "to": "c6"
+          },
+          {
+            "from": "f1",
+            "to": "b5"
+          },
+          {
+            "from": "a7",
+            "to": "a6"
+          },
+          {
+            "from": "b5",
+            "to": "a4"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "d2",
+            "to": "d4"
+          },
+          {
+            "from": "b7",
+            "to": "b5"
+          },
+          {
+            "from": "a4",
+            "to": "b3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "d4",
+            "to": "e5"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "b1",
+            "to": "d2"
+          },
+          {
+            "from": "f8",
+            "to": "c5"
+          },
+          {
+            "from": "d2",
+            "to": "e4"
+          },
+          {
+            "from": "d5",
+            "to": "e4"
+          },
+          {
+            "from": "f3",
+            "to": "g5"
+          },
+          {
+            "from": "e6",
+            "to": "b3"
+          },
+          {
+            "from": "a2",
+            "to": "b3"
+          }
+        ],
+        "bestmove": "b8c6",
+        "ponder": "f1b5",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": -35
+      }
+    },
+    {
+      "moveNumber": 3,
+      "move": "f1c4",
+      "player": "white",
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+      "bestMove": {
+        "rank": 1,
+        "depth": 27,
+        "score": {
+          "type": "cp",
+          "value": 40
+        },
+        "moves": [
+          {
+            "from": "f1",
+            "to": "b5"
+          },
+          {
+            "from": "a7",
+            "to": "a6"
+          },
+          {
+            "from": "b5",
+            "to": "a4"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "d2",
+            "to": "d4"
+          },
+          {
+            "from": "b7",
+            "to": "b5"
+          },
+          {
+            "from": "a4",
+            "to": "b3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "d4",
+            "to": "e5"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "b1",
+            "to": "d2"
+          },
+          {
+            "from": "f8",
+            "to": "e7"
+          },
+          {
+            "from": "c2",
+            "to": "c3"
+          },
+          {
+            "from": "e4",
+            "to": "c5"
+          },
+          {
+            "from": "b3",
+            "to": "c2"
+          },
+          {
+            "from": "d5",
+            "to": "d4"
+          },
+          {
+            "from": "d2",
+            "to": "b3"
+          },
+          {
+            "from": "c5",
+            "to": "b3"
+          },
+          {
+            "from": "a2",
+            "to": "b3"
+          }
+        ],
+        "bestmove": "f1b5",
+        "ponder": "a7a6",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": 40
+      }
+    },
+    {
+      "moveNumber": 3,
+      "move": "f8c5",
+      "player": "black",
+      "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+      "bestMove": {
+        "rank": 1,
+        "depth": 26,
+        "score": {
+          "type": "cp",
+          "value": -20
+        },
+        "moves": [
+          {
+            "from": "f8",
+            "to": "c5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "d2",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "c2",
+            "to": "c3"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "h7",
+            "to": "h6"
+          },
+          {
+            "from": "a2",
+            "to": "a4"
+          },
+          {
+            "from": "a7",
+            "to": "a5"
+          },
+          {
+            "from": "h2",
+            "to": "h3"
+          },
+          {
+            "from": "g8",
+            "to": "h8"
+          },
+          {
+            "from": "c4",
+            "to": "b3"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "b1",
+            "to": "d2"
+          },
+          {
+            "from": "c5",
+            "to": "b6"
+          }
+        ],
+        "bestmove": "f8c5",
+        "ponder": "e1g1",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": -20
+      }
+    },
+    {
+      "moveNumber": 4,
+      "move": "c2c3",
+      "player": "white",
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+      "bestMove": {
+        "rank": 1,
+        "depth": 27,
+        "score": {
+          "type": "cp",
+          "value": 24
+        },
+        "moves": [
+          {
+            "from": "d2",
+            "to": "d3"
+          },
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c2",
+            "to": "c3"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "h2",
+            "to": "h3"
+          },
+          {
+            "from": "a7",
+            "to": "a5"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "c4",
+            "to": "b5"
+          },
+          {
+            "from": "c6",
+            "to": "e7"
+          },
+          {
+            "from": "d3",
+            "to": "d4"
+          },
+          {
+            "from": "e5",
+            "to": "d4"
+          },
+          {
+            "from": "c3",
+            "to": "d4"
+          },
+          {
+            "from": "c5",
+            "to": "b4"
+          },
+          {
+            "from": "b1",
+            "to": "c3"
+          }
+        ],
+        "bestmove": "d2d3",
+        "ponder": "g8f6",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": 24
+      }
+    },
+    {
+      "moveNumber": 4,
+      "move": "g8f6",
+      "player": "black",
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 0 4",
+      "bestMove": {
+        "rank": 1,
+        "depth": 21,
+        "score": {
+          "type": "cp",
+          "value": -15
+        },
+        "moves": [
+          {
+            "from": "g8",
+            "to": "f6"
+          },
+          {
+            "from": "d2",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c5",
+            "to": "b6"
+          },
+          {
+            "from": "a2",
+            "to": "a4"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "h2",
+            "to": "h3"
+          },
+          {
+            "from": "h7",
+            "to": "h6"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "b1",
+            "to": "a3"
+          },
+          {
+            "from": "a7",
+            "to": "a6"
+          }
+        ],
+        "bestmove": "g8f6",
+        "ponder": "d2d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": -15
+      }
+    },
+    {
+      "moveNumber": 5,
+      "move": "d2d4",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5",
+      "bestMove": {
+        "rank": 1,
+        "depth": 26,
+        "score": {
+          "type": "cp",
+          "value": 17
+        },
+        "moves": [
+          {
+            "from": "d2",
+            "to": "d3"
+          },
+          {
+            "from": "a7",
+            "to": "a5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "d3",
+            "to": "d4"
+          },
+          {
+            "from": "c5",
+            "to": "b6"
+          },
+          {
+            "from": "c1",
+            "to": "g5"
+          },
+          {
+            "from": "c8",
+            "to": "g4"
+          }
+        ],
+        "bestmove": "d2d3",
+        "ponder": "a7a5",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": 17
+      }
+    },
+    {
+      "moveNumber": 5,
+      "move": "e5d4",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+      "bestMove": {
+        "rank": 1,
+        "depth": 30,
+        "score": {
+          "type": "cp",
+          "value": 0
+        },
+        "moves": [
+          {
+            "from": "e5",
+            "to": "d4"
+          },
+          {
+            "from": "c3",
+            "to": "d4"
+          },
+          {
+            "from": "c5",
+            "to": "b4"
+          },
+          {
+            "from": "c1",
+            "to": "d2"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "d2",
+            "to": "b4"
+          },
+          {
+            "from": "c6",
+            "to": "b4"
+          },
+          {
+            "from": "c4",
+            "to": "f7"
+          },
+          {
+            "from": "e8",
+            "to": "f7"
+          },
+          {
+            "from": "d1",
+            "to": "b3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "b3",
+            "to": "b4"
+          },
+          {
+            "from": "h8",
+            "to": "e8"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "e4",
+            "to": "g5"
+          },
+          {
+            "from": "f3",
+            "to": "e5"
+          },
+          {
+            "from": "f7",
+            "to": "g8"
+          },
+          {
+            "from": "b1",
+            "to": "c3"
+          },
+          {
+            "from": "a7",
+            "to": "a5"
+          },
+          {
+            "from": "b4",
+            "to": "a3"
+          }
+        ],
+        "bestmove": "e5d4",
+        "ponder": "c3d4",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "opening",
+      "evaluation": {
+        "type": "cp",
+        "value": 0
+      }
+    },
+    {
+      "moveNumber": 6,
+      "move": "c3d4",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BpP3/2P2N2/PP3PPP/RNBQK2R w KQkq - 0 6",
+      "bestMove": {
+        "rank": 1,
+        "depth": 32,
+        "score": {
+          "type": "cp",
+          "value": -9
+        },
+        "moves": [
+          {
+            "from": "e4",
+            "to": "e5"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "c4",
+            "to": "b5"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "c3",
+            "to": "d4"
+          },
+          {
+            "from": "c5",
+            "to": "b6"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "b1",
+            "to": "c3"
+          },
+          {
+            "from": "c8",
+            "to": "g4"
+          },
+          {
+            "from": "b5",
+            "to": "c6"
+          },
+          {
+            "from": "b7",
+            "to": "c6"
+          },
+          {
+            "from": "h2",
+            "to": "h3"
+          },
+          {
+            "from": "g4",
+            "to": "f3"
+          },
+          {
+            "from": "d1",
+            "to": "f3"
+          },
+          {
+            "from": "f7",
+            "to": "f6"
+          },
+          {
+            "from": "e5",
+            "to": "f6"
+          },
+          {
+            "from": "d8",
+            "to": "f6"
+          }
+        ],
+        "bestmove": "e4e5",
+        "ponder": "d7d5",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -9
+      }
+    },
+    {
+      "moveNumber": 6,
+      "move": "c5b4",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 6",
+      "bestMove": {
+        "rank": 1,
+        "depth": 27,
+        "score": {
+          "type": "cp",
+          "value": 12
+        },
+        "moves": [
+          {
+            "from": "c5",
+            "to": "b4"
+          },
+          {
+            "from": "c1",
+            "to": "d2"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "d2",
+            "to": "b4"
+          },
+          {
+            "from": "c6",
+            "to": "b4"
+          },
+          {
+            "from": "c4",
+            "to": "f7"
+          },
+          {
+            "from": "e8",
+            "to": "f7"
+          },
+          {
+            "from": "d1",
+            "to": "b3"
+          },
+          {
+            "from": "f7",
+            "to": "f8"
+          },
+          {
+            "from": "b3",
+            "to": "b4"
+          },
+          {
+            "from": "d8",
+            "to": "e7"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "f8",
+            "to": "e7"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "e4",
+            "to": "f6"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "e7",
+            "to": "d8"
+          },
+          {
+            "from": "f3",
+            "to": "g5"
+          },
+          {
+            "from": "h8",
+            "to": "f8"
+          },
+          {
+            "from": "b1",
+            "to": "c3"
+          },
+          {
+            "from": "h7",
+            "to": "h6"
+          },
+          {
+            "from": "g5",
+            "to": "e4"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "e1",
+            "to": "e4"
+          }
+        ],
+        "bestmove": "c5b4",
+        "ponder": "c1d2",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 12
+      }
+    },
+    {
+      "moveNumber": 7,
+      "move": "b1c3",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7",
+      "bestMove": {
+        "rank": 1,
+        "depth": 30,
+        "score": {
+          "type": "cp",
+          "value": -16
+        },
+        "moves": [
+          {
+            "from": "c1",
+            "to": "d2"
+          },
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "d2",
+            "to": "b4"
+          },
+          {
+            "from": "c6",
+            "to": "b4"
+          },
+          {
+            "from": "c4",
+            "to": "f7"
+          },
+          {
+            "from": "e8",
+            "to": "f7"
+          },
+          {
+            "from": "d1",
+            "to": "b3"
+          },
+          {
+            "from": "f7",
+            "to": "f8"
+          },
+          {
+            "from": "b3",
+            "to": "b4"
+          },
+          {
+            "from": "d8",
+            "to": "e7"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "f8",
+            "to": "e7"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "h8",
+            "to": "e8"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "e7",
+            "to": "f8"
+          },
+          {
+            "from": "f3",
+            "to": "d2"
+          },
+          {
+            "from": "e4",
+            "to": "f6"
+          },
+          {
+            "from": "b1",
+            "to": "c3"
+          },
+          {
+            "from": "e8",
+            "to": "e1"
+          },
+          {
+            "from": "a1",
+            "to": "e1"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          }
+        ],
+        "bestmove": "c1d2",
+        "ponder": "f6e4",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -16
+      }
+    },
+    {
+      "moveNumber": 7,
+      "move": "f6e4",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/2N2N2/PP3PPP/R1BQK2R b KQkq - 2 7",
+      "bestMove": {
+        "rank": 1,
+        "depth": 28,
+        "score": {
+          "type": "cp",
+          "value": 41
+        },
+        "moves": [
+          {
+            "from": "f6",
+            "to": "e4"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "d4",
+            "to": "d5"
+          },
+          {
+            "from": "c3",
+            "to": "f6"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "c6",
+            "to": "e7"
+          },
+          {
+            "from": "e1",
+            "to": "e4"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c1",
+            "to": "g5"
+          },
+          {
+            "from": "e7",
+            "to": "g6"
+          },
+          {
+            "from": "g5",
+            "to": "f6"
+          },
+          {
+            "from": "d8",
+            "to": "f6"
+          },
+          {
+            "from": "d5",
+            "to": "d6"
+          },
+          {
+            "from": "b7",
+            "to": "b5"
+          },
+          {
+            "from": "c4",
+            "to": "b5"
+          },
+          {
+            "from": "a8",
+            "to": "b8"
+          },
+          {
+            "from": "b5",
+            "to": "f1"
+          },
+          {
+            "from": "c7",
+            "to": "d6"
+          },
+          {
+            "from": "d1",
+            "to": "d4"
+          },
+          {
+            "from": "b8",
+            "to": "b2"
+          }
+        ],
+        "bestmove": "f6e4",
+        "ponder": "e1g1",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 41
+      }
+    },
+    {
+      "moveNumber": 8,
+      "move": "e1g1",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 29,
+        "score": {
+          "type": "cp",
+          "value": -39
+        },
+        "moves": [
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "d4",
+            "to": "d5"
+          },
+          {
+            "from": "c3",
+            "to": "f6"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "c6",
+            "to": "e7"
+          },
+          {
+            "from": "e1",
+            "to": "e4"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c1",
+            "to": "g5"
+          },
+          {
+            "from": "e7",
+            "to": "g6"
+          },
+          {
+            "from": "g5",
+            "to": "f6"
+          },
+          {
+            "from": "d8",
+            "to": "f6"
+          },
+          {
+            "from": "d1",
+            "to": "d4"
+          },
+          {
+            "from": "f6",
+            "to": "d4"
+          },
+          {
+            "from": "f3",
+            "to": "d4"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "a1",
+            "to": "c1"
+          },
+          {
+            "from": "c8",
+            "to": "d7"
+          },
+          {
+            "from": "c4",
+            "to": "b5"
+          },
+          {
+            "from": "d7",
+            "to": "b5"
+          },
+          {
+            "from": "d4",
+            "to": "b5"
+          }
+        ],
+        "bestmove": "e1g1",
+        "ponder": "b4c3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -39
+      }
+    },
+    {
+      "moveNumber": 8,
+      "move": "e4c3",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 30,
+        "score": {
+          "type": "cp",
+          "value": -36
+        },
+        "moves": [
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "d4",
+            "to": "d5"
+          },
+          {
+            "from": "c6",
+            "to": "e5"
+          },
+          {
+            "from": "d1",
+            "to": "e2"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "e2",
+            "to": "e4"
+          },
+          {
+            "from": "e5",
+            "to": "f3"
+          },
+          {
+            "from": "e4",
+            "to": "f3"
+          },
+          {
+            "from": "c3",
+            "to": "e5"
+          },
+          {
+            "from": "c1",
+            "to": "f4"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "f4",
+            "to": "e5"
+          },
+          {
+            "from": "d6",
+            "to": "e5"
+          },
+          {
+            "from": "a1",
+            "to": "e1"
+          },
+          {
+            "from": "d8",
+            "to": "d6"
+          },
+          {
+            "from": "f3",
+            "to": "e4"
+          },
+          {
+            "from": "f8",
+            "to": "e8"
+          }
+        ],
+        "bestmove": "e1g1",
+        "ponder": "b4c3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -36
+      }
+    },
+    {
+      "moveNumber": 9,
+      "move": "b2c3",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 27,
+        "score": {
+          "type": "cp",
+          "value": -35
+        },
+        "moves": [
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "d4",
+            "to": "d5"
+          },
+          {
+            "from": "c6",
+            "to": "e5"
+          },
+          {
+            "from": "d1",
+            "to": "e2"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "e2",
+            "to": "e4"
+          },
+          {
+            "from": "e5",
+            "to": "f3"
+          },
+          {
+            "from": "e4",
+            "to": "f3"
+          },
+          {
+            "from": "c3",
+            "to": "e5"
+          },
+          {
+            "from": "c1",
+            "to": "f4"
+          },
+          {
+            "from": "d7",
+            "to": "d6"
+          },
+          {
+            "from": "f4",
+            "to": "e5"
+          },
+          {
+            "from": "d6",
+            "to": "e5"
+          },
+          {
+            "from": "a1",
+            "to": "e1"
+          },
+          {
+            "from": "d8",
+            "to": "d6"
+          },
+          {
+            "from": "f3",
+            "to": "e4"
+          },
+          {
+            "from": "c8",
+            "to": "d7"
+          },
+          {
+            "from": "e4",
+            "to": "e5"
+          },
+          {
+            "from": "a8",
+            "to": "e8"
+          },
+          {
+            "from": "e5",
+            "to": "d6"
+          },
+          {
+            "from": "c7",
+            "to": "d6"
+          },
+          {
+            "from": "e1",
+            "to": "e8"
+          },
+          {
+            "from": "f8",
+            "to": "e8"
+          },
+          {
+            "from": "g1",
+            "to": "h1"
+          },
+          {
+            "from": "b7",
+            "to": "b6"
+          }
+        ],
+        "bestmove": "e1g1",
+        "ponder": "b4c3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -35
+      }
+    },
+    {
+      "moveNumber": 9,
+      "move": "b4c3",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 28,
+        "score": {
+          "type": "cp",
+          "value": -37
+        },
+        "moves": [
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "b2",
+            "to": "c3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "d1",
+            "to": "c2"
+          },
+          {
+            "from": "f8",
+            "to": "e8"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "c8",
+            "to": "f5"
+          },
+          {
+            "from": "c1",
+            "to": "f4"
+          },
+          {
+            "from": "d8",
+            "to": "f6"
+          },
+          {
+            "from": "f4",
+            "to": "c7"
+          }
+        ],
+        "bestmove": "e1g1",
+        "ponder": "b4c3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -37
+      }
+    },
+    {
+      "moveNumber": 10,
+      "move": "d1b3",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 29,
+        "score": {
+          "type": "cp",
+          "value": -24
+        },
+        "moves": [
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "b2",
+            "to": "c3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "f8",
+            "to": "e8"
+          },
+          {
+            "from": "d1",
+            "to": "c2"
+          },
+          {
+            "from": "c8",
+            "to": "f5"
+          },
+          {
+            "from": "c1",
+            "to": "f4"
+          },
+          {
+            "from": "c6",
+            "to": "e7"
+          },
+          {
+            "from": "f3",
+            "to": "h4"
+          },
+          {
+            "from": "f5",
+            "to": "g6"
+          },
+          {
+            "from": "h4",
+            "to": "g6"
+          },
+          {
+            "from": "e7",
+            "to": "g6"
+          },
+          {
+            "from": "d3",
+            "to": "e4"
+          },
+          {
+            "from": "d5",
+            "to": "e4"
+          },
+          {
+            "from": "e1",
+            "to": "e4"
+          },
+          {
+            "from": "e8",
+            "to": "e4"
+          },
+          {
+            "from": "c2",
+            "to": "e4"
+          }
+        ],
+        "bestmove": "e1g1",
+        "ponder": "b4c3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": -24
+      }
+    },
+    {
+      "moveNumber": 10,
+      "move": "c3a1",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 25,
+        "score": {
+          "type": "cp",
+          "value": 82
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "a7",
+            "to": "a6"
+          },
+          {
+            "from": "c3",
+            "to": "e2"
+          },
+          {
+            "from": "e7",
+            "to": "d6"
+          },
+          {
+            "from": "e2",
+            "to": "f4"
+          },
+          {
+            "from": "e6",
+            "to": "g4"
+          },
+          {
+            "from": "f3",
+            "to": "e5"
+          },
+          {
+            "from": "e4",
+            "to": "c5"
+          },
+          {
+            "from": "d3",
+            "to": "h7"
+          },
+          {
+            "from": "g8",
+            "to": "h7"
+          },
+          {
+            "from": "b3",
+            "to": "c2"
+          },
+          {
+            "from": "c5",
+            "to": "e4"
+          },
+          {
+            "from": "e5",
+            "to": "g4"
+          },
+          {
+            "from": "d6",
+            "to": "f4"
+          },
+          {
+            "from": "e3",
+            "to": "f4"
+          },
+          {
+            "from": "c6",
+            "to": "d4"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 82
+      }
+    },
+    {
+      "moveNumber": 11,
+      "move": "c4f7",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 26,
+        "score": {
+          "type": "cp",
+          "value": 79
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "a8",
+            "to": "b8"
+          },
+          {
+            "from": "a1",
+            "to": "c1"
+          },
+          {
+            "from": "g8",
+            "to": "h8"
+          },
+          {
+            "from": "c3",
+            "to": "e2"
+          },
+          {
+            "from": "g7",
+            "to": "g5"
+          },
+          {
+            "from": "e2",
+            "to": "g3"
+          },
+          {
+            "from": "g5",
+            "to": "g4"
+          },
+          {
+            "from": "d3",
+            "to": "e4"
+          },
+          {
+            "from": "d5",
+            "to": "e4"
+          },
+          {
+            "from": "d4",
+            "to": "d5"
+          },
+          {
+            "from": "e6",
+            "to": "d5"
+          },
+          {
+            "from": "b3",
+            "to": "c3"
+          },
+          {
+            "from": "e7",
+            "to": "f6"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 79
+      }
+    },
+    {
+      "moveNumber": 11,
+      "move": "e8f7",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 32,
+        "score": {
+          "type": "cp",
+          "value": 80
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b7",
+            "to": "a6"
+          },
+          {
+            "from": "c7",
+            "to": "c5"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "e4",
+            "to": "c3"
+          },
+          {
+            "from": "b2",
+            "to": "c3"
+          },
+          {
+            "from": "e6",
+            "to": "c8"
+          },
+          {
+            "from": "a6",
+            "to": "b5"
+          },
+          {
+            "from": "c5",
+            "to": "c4"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 80
+      }
+    },
+    {
+      "moveNumber": 12,
+      "move": "f3e5",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 25,
+        "score": {
+          "type": "cp",
+          "value": 72
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "c3"
+          },
+          {
+            "from": "b2",
+            "to": "c3"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b3",
+            "to": "c2"
+          },
+          {
+            "from": "f8",
+            "to": "e8"
+          },
+          {
+            "from": "c3",
+            "to": "c4"
+          },
+          {
+            "from": "e6",
+            "to": "f5"
+          },
+          {
+            "from": "c4",
+            "to": "d5"
+          },
+          {
+            "from": "d8",
+            "to": "d5"
+          },
+          {
+            "from": "c1",
+            "to": "f4"
+          },
+          {
+            "from": "e4",
+            "to": "d6"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 72
+      }
+    },
+    {
+      "moveNumber": 12,
+      "move": "f7e8",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 29,
+        "score": {
+          "type": "cp",
+          "value": 80
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "d6"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b7",
+            "to": "a6"
+          },
+          {
+            "from": "a5",
+            "to": "b3"
+          },
+          {
+            "from": "a1",
+            "to": "b1"
+          },
+          {
+            "from": "b3",
+            "to": "c5"
+          },
+          {
+            "from": "d4",
+            "to": "c5"
+          },
+          {
+            "from": "e4",
+            "to": "c5"
+          },
+          {
+            "from": "d3",
+            "to": "h7"
+          },
+          {
+            "from": "g8",
+            "to": "h7"
+          },
+          {
+            "from": "a6",
+            "to": "e2"
+          },
+          {
+            "from": "e6",
+            "to": "f5"
+          },
+          {
+            "from": "c1",
+            "to": "g5"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 80
+      }
+    },
+    {
+      "moveNumber": 13,
+      "move": "b3f7",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 33,
+        "score": {
+          "type": "cp",
+          "value": 77
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "d6"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b7",
+            "to": "b5"
+          },
+          {
+            "from": "c7",
+            "to": "c6"
+          },
+          {
+            "from": "b5",
+            "to": "a4"
+          },
+          {
+            "from": "a8",
+            "to": "b8"
+          },
+          {
+            "from": "b2",
+            "to": "b4"
+          },
+          {
+            "from": "e4",
+            "to": "c3"
+          },
+          {
+            "from": "a4",
+            "to": "a5"
+          },
+          {
+            "from": "d8",
+            "to": "a5"
+          },
+          {
+            "from": "b4",
+            "to": "a5"
+          },
+          {
+            "from": "h7",
+            "to": "h6"
+          },
+          {
+            "from": "h2",
+            "to": "h3"
+          },
+          {
+            "from": "b8",
+            "to": "b3"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "f8",
+            "to": "b8"
+          },
+          {
+            "from": "d3",
+            "to": "c2"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c1",
+            "to": "d2"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 77
+      }
+    },
+    {
+      "moveNumber": 13,
+      "move": "e8d8",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 33,
+        "score": {
+          "type": "cp",
+          "value": 81
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b7",
+            "to": "a6"
+          },
+          {
+            "from": "c7",
+            "to": "c5"
+          },
+          {
+            "from": "d3",
+            "to": "c2"
+          },
+          {
+            "from": "c5",
+            "to": "c4"
+          },
+          {
+            "from": "f3",
+            "to": "e5"
+          },
+          {
+            "from": "e4",
+            "to": "c3"
+          },
+          {
+            "from": "b2",
+            "to": "c3"
+          },
+          {
+            "from": "d8",
+            "to": "c7"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 81
+      }
+    },
+    {
+      "moveNumber": 14,
+      "move": "e5c6",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 36,
+        "score": {
+          "type": "cp",
+          "value": 80
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b7",
+            "to": "a6"
+          },
+          {
+            "from": "c7",
+            "to": "c5"
+          },
+          {
+            "from": "d3",
+            "to": "c2"
+          },
+          {
+            "from": "c5",
+            "to": "c4"
+          },
+          {
+            "from": "c2",
+            "to": "e4"
+          },
+          {
+            "from": "d5",
+            "to": "e4"
+          },
+          {
+            "from": "f3",
+            "to": "e5"
+          },
+          {
+            "from": "a5",
+            "to": "b3"
+          },
+          {
+            "from": "e5",
+            "to": "c6"
+          },
+          {
+            "from": "d8",
+            "to": "d6"
+          },
+          {
+            "from": "c3",
+            "to": "e4"
+          },
+          {
+            "from": "d6",
+            "to": "c7"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 80
+      }
+    },
+    {
+      "moveNumber": 14,
+      "move": "d8c6",
+      "player": "black",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 32,
+        "score": {
+          "type": "cp",
+          "value": 85
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "e7"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "a8",
+            "to": "b8"
+          },
+          {
+            "from": "a1",
+            "to": "c1"
+          },
+          {
+            "from": "g8",
+            "to": "h8"
+          },
+          {
+            "from": "c3",
+            "to": "e2"
+          },
+          {
+            "from": "f7",
+            "to": "f5"
+          },
+          {
+            "from": "f3",
+            "to": "e5"
+          },
+          {
+            "from": "c6",
+            "to": "e5"
+          },
+          {
+            "from": "d4",
+            "to": "e5"
+          },
+          {
+            "from": "d5",
+            "to": "d4"
+          },
+          {
+            "from": "b3",
+            "to": "e6"
+          },
+          {
+            "from": "d4",
+            "to": "e3"
+          },
+          {
+            "from": "d3",
+            "to": "e4"
+          },
+          {
+            "from": "e3",
+            "to": "f2"
+          },
+          {
+            "from": "f1",
+            "to": "f2"
+          },
+          {
+            "from": "f5",
+            "to": "e4"
+          },
+          {
+            "from": "f2",
+            "to": "f8"
+          },
+          {
+            "from": "e7",
+            "to": "f8"
+          },
+          {
+            "from": "e6",
+            "to": "f7"
+          },
+          {
+            "from": "d8",
+            "to": "d3"
+          },
+          {
+            "from": "f7",
+            "to": "c7"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 85
+      }
+    },
+    {
+      "moveNumber": 15,
+      "move": "f7e6",
+      "player": "white",
+      "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+      "bestMove": {
+        "rank": 1,
+        "depth": 34,
+        "score": {
+          "type": "cp",
+          "value": 89
+        },
+        "moves": [
+          {
+            "from": "e8",
+            "to": "g8"
+          },
+          {
+            "from": "c4",
+            "to": "d3"
+          },
+          {
+            "from": "d7",
+            "to": "d5"
+          },
+          {
+            "from": "e1",
+            "to": "g1"
+          },
+          {
+            "from": "c8",
+            "to": "e6"
+          },
+          {
+            "from": "a2",
+            "to": "a3"
+          },
+          {
+            "from": "b4",
+            "to": "d6"
+          },
+          {
+            "from": "b3",
+            "to": "b7"
+          },
+          {
+            "from": "c6",
+            "to": "a5"
+          },
+          {
+            "from": "b7",
+            "to": "b5"
+          },
+          {
+            "from": "c7",
+            "to": "c6"
+          },
+          {
+            "from": "b5",
+            "to": "a4"
+          },
+          {
+            "from": "a8",
+            "to": "b8"
+          },
+          {
+            "from": "b2",
+            "to": "b4"
+          },
+          {
+            "from": "e4",
+            "to": "c3"
+          },
+          {
+            "from": "a4",
+            "to": "a5"
+          },
+          {
+            "from": "d8",
+            "to": "a5"
+          },
+          {
+            "from": "b4",
+            "to": "a5"
+          },
+          {
+            "from": "c3",
+            "to": "e4"
+          },
+          {
+            "from": "f1",
+            "to": "e1"
+          },
+          {
+            "from": "f7",
+            "to": "f5"
+          },
+          {
+            "from": "d3",
+            "to": "c2"
+          },
+          {
+            "from": "f8",
+            "to": "c8"
+          },
+          {
+            "from": "a1",
+            "to": "b1"
+          },
+          {
+            "from": "b8",
+            "to": "b1"
+          },
+          {
+            "from": "c2",
+            "to": "b1"
+          },
+          {
+            "from": "c6",
+            "to": "c5"
+          },
+          {
+            "from": "d4",
+            "to": "c5"
+          },
+          {
+            "from": "c8",
+            "to": "c5"
+          },
+          {
+            "from": "c1",
+            "to": "e3"
+          },
+          {
+            "from": "c5",
+            "to": "a5"
+          }
+        ],
+        "bestmove": "e8g8",
+        "ponder": "c4d3",
+        "classification": "book",
+        "evaluationDifference": 0
+      },
+      "accuracy": 0,
+      "centipawnLoss": 0,
+      "classification": "unknown",
+      "gamePhase": "middlegame",
+      "evaluation": {
+        "type": "cp",
+        "value": 89
+      }
+    }
+  ],
+  "summary": {
+    "whiteAccuracy": 0,
+    "blackAccuracy": 0,
+    "averageAccuracy": 0,
+    "totalMoves": 29,
+    "whiteMoves": 15,
+    "blackMoves": 14,
+    "bestMoves": 0,
+    "mistakes": 0,
+    "blunders": 0,
+    "averageCentipawnLoss": 0
+  },
+  "gamePhase": {
+    "opening": [
+      {
+        "moveNumber": 1,
+        "move": "e2e4",
+        "player": "white",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "bestMove": {
+          "rank": 1,
+          "depth": 23,
+          "score": {
+            "type": "cp",
+            "value": 29
+          },
+          "moves": [
+            {
+              "from": "e2",
+              "to": "e4"
+            },
+            {
+              "from": "c7",
+              "to": "c5"
+            },
+            {
+              "from": "g1",
+              "to": "f3"
+            },
+            {
+              "from": "b8",
+              "to": "c6"
+            },
+            {
+              "from": "d2",
+              "to": "d4"
+            },
+            {
+              "from": "c5",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "e7",
+              "to": "e5"
+            },
+            {
+              "from": "d4",
+              "to": "b5"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "c2",
+              "to": "c4"
+            },
+            {
+              "from": "a7",
+              "to": "a6"
+            },
+            {
+              "from": "b5",
+              "to": "c3"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "f8",
+              "to": "e7"
+            }
+          ],
+          "bestmove": "e2e4",
+          "ponder": "c7c5",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": 29
+        }
+      },
+      {
+        "moveNumber": 1,
+        "move": "e7e5",
+        "player": "black",
+        "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+        "bestMove": {
+          "rank": 1,
+          "depth": 24,
+          "score": {
+            "type": "cp",
+            "value": -30
+          },
+          "moves": [
+            {
+              "from": "c7",
+              "to": "c5"
+            },
+            {
+              "from": "g1",
+              "to": "f3"
+            },
+            {
+              "from": "b8",
+              "to": "c6"
+            },
+            {
+              "from": "b1",
+              "to": "c3"
+            },
+            {
+              "from": "e7",
+              "to": "e5"
+            },
+            {
+              "from": "f1",
+              "to": "c4"
+            },
+            {
+              "from": "f8",
+              "to": "e7"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "c3",
+              "to": "d5"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "c2",
+              "to": "c3"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "d2",
+              "to": "d4"
+            }
+          ],
+          "bestmove": "c7c5",
+          "ponder": "g1f3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": -30
+        }
+      },
+      {
+        "moveNumber": 2,
+        "move": "g1f3",
+        "player": "white",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+        "bestMove": {
+          "rank": 1,
+          "depth": 21,
+          "score": {
+            "type": "cp",
+            "value": 31
+          },
+          "moves": [
+            {
+              "from": "g1",
+              "to": "f3"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "d2",
+              "to": "d4"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "f1",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            },
+            {
+              "from": "b8",
+              "to": "d7"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "d7",
+              "to": "e5"
+            },
+            {
+              "from": "d4",
+              "to": "e5"
+            },
+            {
+              "from": "c7",
+              "to": "c6"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "f8",
+              "to": "e7"
+            },
+            {
+              "from": "d3",
+              "to": "e4"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            },
+            {
+              "from": "d1",
+              "to": "d8"
+            },
+            {
+              "from": "e7",
+              "to": "d8"
+            }
+          ],
+          "bestmove": "g1f3",
+          "ponder": "g8f6",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": 31
+        }
+      },
+      {
+        "moveNumber": 2,
+        "move": "b8c6",
+        "player": "black",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+        "bestMove": {
+          "rank": 1,
+          "depth": 24,
+          "score": {
+            "type": "cp",
+            "value": -35
+          },
+          "moves": [
+            {
+              "from": "b8",
+              "to": "c6"
+            },
+            {
+              "from": "f1",
+              "to": "b5"
+            },
+            {
+              "from": "a7",
+              "to": "a6"
+            },
+            {
+              "from": "b5",
+              "to": "a4"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "d2",
+              "to": "d4"
+            },
+            {
+              "from": "b7",
+              "to": "b5"
+            },
+            {
+              "from": "a4",
+              "to": "b3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "d4",
+              "to": "e5"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "b1",
+              "to": "d2"
+            },
+            {
+              "from": "f8",
+              "to": "c5"
+            },
+            {
+              "from": "d2",
+              "to": "e4"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            },
+            {
+              "from": "f3",
+              "to": "g5"
+            },
+            {
+              "from": "e6",
+              "to": "b3"
+            },
+            {
+              "from": "a2",
+              "to": "b3"
+            }
+          ],
+          "bestmove": "b8c6",
+          "ponder": "f1b5",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": -35
+        }
+      },
+      {
+        "moveNumber": 3,
+        "move": "f1c4",
+        "player": "white",
+        "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+        "bestMove": {
+          "rank": 1,
+          "depth": 27,
+          "score": {
+            "type": "cp",
+            "value": 40
+          },
+          "moves": [
+            {
+              "from": "f1",
+              "to": "b5"
+            },
+            {
+              "from": "a7",
+              "to": "a6"
+            },
+            {
+              "from": "b5",
+              "to": "a4"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "d2",
+              "to": "d4"
+            },
+            {
+              "from": "b7",
+              "to": "b5"
+            },
+            {
+              "from": "a4",
+              "to": "b3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "d4",
+              "to": "e5"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "b1",
+              "to": "d2"
+            },
+            {
+              "from": "f8",
+              "to": "e7"
+            },
+            {
+              "from": "c2",
+              "to": "c3"
+            },
+            {
+              "from": "e4",
+              "to": "c5"
+            },
+            {
+              "from": "b3",
+              "to": "c2"
+            },
+            {
+              "from": "d5",
+              "to": "d4"
+            },
+            {
+              "from": "d2",
+              "to": "b3"
+            },
+            {
+              "from": "c5",
+              "to": "b3"
+            },
+            {
+              "from": "a2",
+              "to": "b3"
+            }
+          ],
+          "bestmove": "f1b5",
+          "ponder": "a7a6",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": 40
+        }
+      },
+      {
+        "moveNumber": 3,
+        "move": "f8c5",
+        "player": "black",
+        "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+        "bestMove": {
+          "rank": 1,
+          "depth": 26,
+          "score": {
+            "type": "cp",
+            "value": -20
+          },
+          "moves": [
+            {
+              "from": "f8",
+              "to": "c5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "d2",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "c2",
+              "to": "c3"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "h7",
+              "to": "h6"
+            },
+            {
+              "from": "a2",
+              "to": "a4"
+            },
+            {
+              "from": "a7",
+              "to": "a5"
+            },
+            {
+              "from": "h2",
+              "to": "h3"
+            },
+            {
+              "from": "g8",
+              "to": "h8"
+            },
+            {
+              "from": "c4",
+              "to": "b3"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "b1",
+              "to": "d2"
+            },
+            {
+              "from": "c5",
+              "to": "b6"
+            }
+          ],
+          "bestmove": "f8c5",
+          "ponder": "e1g1",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": -20
+        }
+      },
+      {
+        "moveNumber": 4,
+        "move": "c2c3",
+        "player": "white",
+        "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+        "bestMove": {
+          "rank": 1,
+          "depth": 27,
+          "score": {
+            "type": "cp",
+            "value": 24
+          },
+          "moves": [
+            {
+              "from": "d2",
+              "to": "d3"
+            },
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c2",
+              "to": "c3"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "h2",
+              "to": "h3"
+            },
+            {
+              "from": "a7",
+              "to": "a5"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "c4",
+              "to": "b5"
+            },
+            {
+              "from": "c6",
+              "to": "e7"
+            },
+            {
+              "from": "d3",
+              "to": "d4"
+            },
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "c3",
+              "to": "d4"
+            },
+            {
+              "from": "c5",
+              "to": "b4"
+            },
+            {
+              "from": "b1",
+              "to": "c3"
+            }
+          ],
+          "bestmove": "d2d3",
+          "ponder": "g8f6",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": 24
+        }
+      },
+      {
+        "moveNumber": 4,
+        "move": "g8f6",
+        "player": "black",
+        "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 0 4",
+        "bestMove": {
+          "rank": 1,
+          "depth": 21,
+          "score": {
+            "type": "cp",
+            "value": -15
+          },
+          "moves": [
+            {
+              "from": "g8",
+              "to": "f6"
+            },
+            {
+              "from": "d2",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c5",
+              "to": "b6"
+            },
+            {
+              "from": "a2",
+              "to": "a4"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "h2",
+              "to": "h3"
+            },
+            {
+              "from": "h7",
+              "to": "h6"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "b1",
+              "to": "a3"
+            },
+            {
+              "from": "a7",
+              "to": "a6"
+            }
+          ],
+          "bestmove": "g8f6",
+          "ponder": "d2d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": -15
+        }
+      },
+      {
+        "moveNumber": 5,
+        "move": "d2d4",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5",
+        "bestMove": {
+          "rank": 1,
+          "depth": 26,
+          "score": {
+            "type": "cp",
+            "value": 17
+          },
+          "moves": [
+            {
+              "from": "d2",
+              "to": "d3"
+            },
+            {
+              "from": "a7",
+              "to": "a5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "d3",
+              "to": "d4"
+            },
+            {
+              "from": "c5",
+              "to": "b6"
+            },
+            {
+              "from": "c1",
+              "to": "g5"
+            },
+            {
+              "from": "c8",
+              "to": "g4"
+            }
+          ],
+          "bestmove": "d2d3",
+          "ponder": "a7a5",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": 17
+        }
+      },
+      {
+        "moveNumber": 5,
+        "move": "e5d4",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+        "bestMove": {
+          "rank": 1,
+          "depth": 30,
+          "score": {
+            "type": "cp",
+            "value": 0
+          },
+          "moves": [
+            {
+              "from": "e5",
+              "to": "d4"
+            },
+            {
+              "from": "c3",
+              "to": "d4"
+            },
+            {
+              "from": "c5",
+              "to": "b4"
+            },
+            {
+              "from": "c1",
+              "to": "d2"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "d2",
+              "to": "b4"
+            },
+            {
+              "from": "c6",
+              "to": "b4"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            },
+            {
+              "from": "e8",
+              "to": "f7"
+            },
+            {
+              "from": "d1",
+              "to": "b3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "b3",
+              "to": "b4"
+            },
+            {
+              "from": "h8",
+              "to": "e8"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "e4",
+              "to": "g5"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            },
+            {
+              "from": "f7",
+              "to": "g8"
+            },
+            {
+              "from": "b1",
+              "to": "c3"
+            },
+            {
+              "from": "a7",
+              "to": "a5"
+            },
+            {
+              "from": "b4",
+              "to": "a3"
+            }
+          ],
+          "bestmove": "e5d4",
+          "ponder": "c3d4",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "opening",
+        "evaluation": {
+          "type": "cp",
+          "value": 0
+        }
+      }
+    ],
+    "middlegame": [
+      {
+        "moveNumber": 6,
+        "move": "c3d4",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BpP3/2P2N2/PP3PPP/RNBQK2R w KQkq - 0 6",
+        "bestMove": {
+          "rank": 1,
+          "depth": 32,
+          "score": {
+            "type": "cp",
+            "value": -9
+          },
+          "moves": [
+            {
+              "from": "e4",
+              "to": "e5"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "c4",
+              "to": "b5"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "c3",
+              "to": "d4"
+            },
+            {
+              "from": "c5",
+              "to": "b6"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "b1",
+              "to": "c3"
+            },
+            {
+              "from": "c8",
+              "to": "g4"
+            },
+            {
+              "from": "b5",
+              "to": "c6"
+            },
+            {
+              "from": "b7",
+              "to": "c6"
+            },
+            {
+              "from": "h2",
+              "to": "h3"
+            },
+            {
+              "from": "g4",
+              "to": "f3"
+            },
+            {
+              "from": "d1",
+              "to": "f3"
+            },
+            {
+              "from": "f7",
+              "to": "f6"
+            },
+            {
+              "from": "e5",
+              "to": "f6"
+            },
+            {
+              "from": "d8",
+              "to": "f6"
+            }
+          ],
+          "bestmove": "e4e5",
+          "ponder": "d7d5",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -9
+        }
+      },
+      {
+        "moveNumber": 6,
+        "move": "c5b4",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 6",
+        "bestMove": {
+          "rank": 1,
+          "depth": 27,
+          "score": {
+            "type": "cp",
+            "value": 12
+          },
+          "moves": [
+            {
+              "from": "c5",
+              "to": "b4"
+            },
+            {
+              "from": "c1",
+              "to": "d2"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "d2",
+              "to": "b4"
+            },
+            {
+              "from": "c6",
+              "to": "b4"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            },
+            {
+              "from": "e8",
+              "to": "f7"
+            },
+            {
+              "from": "d1",
+              "to": "b3"
+            },
+            {
+              "from": "f7",
+              "to": "f8"
+            },
+            {
+              "from": "b3",
+              "to": "b4"
+            },
+            {
+              "from": "d8",
+              "to": "e7"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "f8",
+              "to": "e7"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "e4",
+              "to": "f6"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "e7",
+              "to": "d8"
+            },
+            {
+              "from": "f3",
+              "to": "g5"
+            },
+            {
+              "from": "h8",
+              "to": "f8"
+            },
+            {
+              "from": "b1",
+              "to": "c3"
+            },
+            {
+              "from": "h7",
+              "to": "h6"
+            },
+            {
+              "from": "g5",
+              "to": "e4"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "e1",
+              "to": "e4"
+            }
+          ],
+          "bestmove": "c5b4",
+          "ponder": "c1d2",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 12
+        }
+      },
+      {
+        "moveNumber": 7,
+        "move": "b1c3",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 7",
+        "bestMove": {
+          "rank": 1,
+          "depth": 30,
+          "score": {
+            "type": "cp",
+            "value": -16
+          },
+          "moves": [
+            {
+              "from": "c1",
+              "to": "d2"
+            },
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "d2",
+              "to": "b4"
+            },
+            {
+              "from": "c6",
+              "to": "b4"
+            },
+            {
+              "from": "c4",
+              "to": "f7"
+            },
+            {
+              "from": "e8",
+              "to": "f7"
+            },
+            {
+              "from": "d1",
+              "to": "b3"
+            },
+            {
+              "from": "f7",
+              "to": "f8"
+            },
+            {
+              "from": "b3",
+              "to": "b4"
+            },
+            {
+              "from": "d8",
+              "to": "e7"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "f8",
+              "to": "e7"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "h8",
+              "to": "e8"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "e7",
+              "to": "f8"
+            },
+            {
+              "from": "f3",
+              "to": "d2"
+            },
+            {
+              "from": "e4",
+              "to": "f6"
+            },
+            {
+              "from": "b1",
+              "to": "c3"
+            },
+            {
+              "from": "e8",
+              "to": "e1"
+            },
+            {
+              "from": "a1",
+              "to": "e1"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            }
+          ],
+          "bestmove": "c1d2",
+          "ponder": "f6e4",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -16
+        }
+      },
+      {
+        "moveNumber": 7,
+        "move": "f6e4",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n2n2/8/1bBPP3/2N2N2/PP3PPP/R1BQK2R b KQkq - 2 7",
+        "bestMove": {
+          "rank": 1,
+          "depth": 28,
+          "score": {
+            "type": "cp",
+            "value": 41
+          },
+          "moves": [
+            {
+              "from": "f6",
+              "to": "e4"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "d4",
+              "to": "d5"
+            },
+            {
+              "from": "c3",
+              "to": "f6"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "c6",
+              "to": "e7"
+            },
+            {
+              "from": "e1",
+              "to": "e4"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c1",
+              "to": "g5"
+            },
+            {
+              "from": "e7",
+              "to": "g6"
+            },
+            {
+              "from": "g5",
+              "to": "f6"
+            },
+            {
+              "from": "d8",
+              "to": "f6"
+            },
+            {
+              "from": "d5",
+              "to": "d6"
+            },
+            {
+              "from": "b7",
+              "to": "b5"
+            },
+            {
+              "from": "c4",
+              "to": "b5"
+            },
+            {
+              "from": "a8",
+              "to": "b8"
+            },
+            {
+              "from": "b5",
+              "to": "f1"
+            },
+            {
+              "from": "c7",
+              "to": "d6"
+            },
+            {
+              "from": "d1",
+              "to": "d4"
+            },
+            {
+              "from": "b8",
+              "to": "b2"
+            }
+          ],
+          "bestmove": "f6e4",
+          "ponder": "e1g1",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 41
+        }
+      },
+      {
+        "moveNumber": 8,
+        "move": "e1g1",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 29,
+          "score": {
+            "type": "cp",
+            "value": -39
+          },
+          "moves": [
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "d4",
+              "to": "d5"
+            },
+            {
+              "from": "c3",
+              "to": "f6"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "c6",
+              "to": "e7"
+            },
+            {
+              "from": "e1",
+              "to": "e4"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c1",
+              "to": "g5"
+            },
+            {
+              "from": "e7",
+              "to": "g6"
+            },
+            {
+              "from": "g5",
+              "to": "f6"
+            },
+            {
+              "from": "d8",
+              "to": "f6"
+            },
+            {
+              "from": "d1",
+              "to": "d4"
+            },
+            {
+              "from": "f6",
+              "to": "d4"
+            },
+            {
+              "from": "f3",
+              "to": "d4"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "a1",
+              "to": "c1"
+            },
+            {
+              "from": "c8",
+              "to": "d7"
+            },
+            {
+              "from": "c4",
+              "to": "b5"
+            },
+            {
+              "from": "d7",
+              "to": "b5"
+            },
+            {
+              "from": "d4",
+              "to": "b5"
+            }
+          ],
+          "bestmove": "e1g1",
+          "ponder": "b4c3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -39
+        }
+      },
+      {
+        "moveNumber": 8,
+        "move": "e4c3",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 30,
+          "score": {
+            "type": "cp",
+            "value": -36
+          },
+          "moves": [
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "d4",
+              "to": "d5"
+            },
+            {
+              "from": "c6",
+              "to": "e5"
+            },
+            {
+              "from": "d1",
+              "to": "e2"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "e2",
+              "to": "e4"
+            },
+            {
+              "from": "e5",
+              "to": "f3"
+            },
+            {
+              "from": "e4",
+              "to": "f3"
+            },
+            {
+              "from": "c3",
+              "to": "e5"
+            },
+            {
+              "from": "c1",
+              "to": "f4"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "f4",
+              "to": "e5"
+            },
+            {
+              "from": "d6",
+              "to": "e5"
+            },
+            {
+              "from": "a1",
+              "to": "e1"
+            },
+            {
+              "from": "d8",
+              "to": "d6"
+            },
+            {
+              "from": "f3",
+              "to": "e4"
+            },
+            {
+              "from": "f8",
+              "to": "e8"
+            }
+          ],
+          "bestmove": "e1g1",
+          "ponder": "b4c3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -36
+        }
+      },
+      {
+        "moveNumber": 9,
+        "move": "b2c3",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 27,
+          "score": {
+            "type": "cp",
+            "value": -35
+          },
+          "moves": [
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "d4",
+              "to": "d5"
+            },
+            {
+              "from": "c6",
+              "to": "e5"
+            },
+            {
+              "from": "d1",
+              "to": "e2"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "e2",
+              "to": "e4"
+            },
+            {
+              "from": "e5",
+              "to": "f3"
+            },
+            {
+              "from": "e4",
+              "to": "f3"
+            },
+            {
+              "from": "c3",
+              "to": "e5"
+            },
+            {
+              "from": "c1",
+              "to": "f4"
+            },
+            {
+              "from": "d7",
+              "to": "d6"
+            },
+            {
+              "from": "f4",
+              "to": "e5"
+            },
+            {
+              "from": "d6",
+              "to": "e5"
+            },
+            {
+              "from": "a1",
+              "to": "e1"
+            },
+            {
+              "from": "d8",
+              "to": "d6"
+            },
+            {
+              "from": "f3",
+              "to": "e4"
+            },
+            {
+              "from": "c8",
+              "to": "d7"
+            },
+            {
+              "from": "e4",
+              "to": "e5"
+            },
+            {
+              "from": "a8",
+              "to": "e8"
+            },
+            {
+              "from": "e5",
+              "to": "d6"
+            },
+            {
+              "from": "c7",
+              "to": "d6"
+            },
+            {
+              "from": "e1",
+              "to": "e8"
+            },
+            {
+              "from": "f8",
+              "to": "e8"
+            },
+            {
+              "from": "g1",
+              "to": "h1"
+            },
+            {
+              "from": "b7",
+              "to": "b6"
+            }
+          ],
+          "bestmove": "e1g1",
+          "ponder": "b4c3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -35
+        }
+      },
+      {
+        "moveNumber": 9,
+        "move": "b4c3",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 28,
+          "score": {
+            "type": "cp",
+            "value": -37
+          },
+          "moves": [
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "b2",
+              "to": "c3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "d1",
+              "to": "c2"
+            },
+            {
+              "from": "f8",
+              "to": "e8"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "c8",
+              "to": "f5"
+            },
+            {
+              "from": "c1",
+              "to": "f4"
+            },
+            {
+              "from": "d8",
+              "to": "f6"
+            },
+            {
+              "from": "f4",
+              "to": "c7"
+            }
+          ],
+          "bestmove": "e1g1",
+          "ponder": "b4c3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -37
+        }
+      },
+      {
+        "moveNumber": 10,
+        "move": "d1b3",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 29,
+          "score": {
+            "type": "cp",
+            "value": -24
+          },
+          "moves": [
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "b2",
+              "to": "c3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "f8",
+              "to": "e8"
+            },
+            {
+              "from": "d1",
+              "to": "c2"
+            },
+            {
+              "from": "c8",
+              "to": "f5"
+            },
+            {
+              "from": "c1",
+              "to": "f4"
+            },
+            {
+              "from": "c6",
+              "to": "e7"
+            },
+            {
+              "from": "f3",
+              "to": "h4"
+            },
+            {
+              "from": "f5",
+              "to": "g6"
+            },
+            {
+              "from": "h4",
+              "to": "g6"
+            },
+            {
+              "from": "e7",
+              "to": "g6"
+            },
+            {
+              "from": "d3",
+              "to": "e4"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            },
+            {
+              "from": "e1",
+              "to": "e4"
+            },
+            {
+              "from": "e8",
+              "to": "e4"
+            },
+            {
+              "from": "c2",
+              "to": "e4"
+            }
+          ],
+          "bestmove": "e1g1",
+          "ponder": "b4c3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": -24
+        }
+      },
+      {
+        "moveNumber": 10,
+        "move": "c3a1",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 25,
+          "score": {
+            "type": "cp",
+            "value": 82
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "a7",
+              "to": "a6"
+            },
+            {
+              "from": "c3",
+              "to": "e2"
+            },
+            {
+              "from": "e7",
+              "to": "d6"
+            },
+            {
+              "from": "e2",
+              "to": "f4"
+            },
+            {
+              "from": "e6",
+              "to": "g4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            },
+            {
+              "from": "e4",
+              "to": "c5"
+            },
+            {
+              "from": "d3",
+              "to": "h7"
+            },
+            {
+              "from": "g8",
+              "to": "h7"
+            },
+            {
+              "from": "b3",
+              "to": "c2"
+            },
+            {
+              "from": "c5",
+              "to": "e4"
+            },
+            {
+              "from": "e5",
+              "to": "g4"
+            },
+            {
+              "from": "d6",
+              "to": "f4"
+            },
+            {
+              "from": "e3",
+              "to": "f4"
+            },
+            {
+              "from": "c6",
+              "to": "d4"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 82
+        }
+      },
+      {
+        "moveNumber": 11,
+        "move": "c4f7",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 26,
+          "score": {
+            "type": "cp",
+            "value": 79
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "a8",
+              "to": "b8"
+            },
+            {
+              "from": "a1",
+              "to": "c1"
+            },
+            {
+              "from": "g8",
+              "to": "h8"
+            },
+            {
+              "from": "c3",
+              "to": "e2"
+            },
+            {
+              "from": "g7",
+              "to": "g5"
+            },
+            {
+              "from": "e2",
+              "to": "g3"
+            },
+            {
+              "from": "g5",
+              "to": "g4"
+            },
+            {
+              "from": "d3",
+              "to": "e4"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            },
+            {
+              "from": "d4",
+              "to": "d5"
+            },
+            {
+              "from": "e6",
+              "to": "d5"
+            },
+            {
+              "from": "b3",
+              "to": "c3"
+            },
+            {
+              "from": "e7",
+              "to": "f6"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 79
+        }
+      },
+      {
+        "moveNumber": 11,
+        "move": "e8f7",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 32,
+          "score": {
+            "type": "cp",
+            "value": 80
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b7",
+              "to": "a6"
+            },
+            {
+              "from": "c7",
+              "to": "c5"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "e4",
+              "to": "c3"
+            },
+            {
+              "from": "b2",
+              "to": "c3"
+            },
+            {
+              "from": "e6",
+              "to": "c8"
+            },
+            {
+              "from": "a6",
+              "to": "b5"
+            },
+            {
+              "from": "c5",
+              "to": "c4"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 80
+        }
+      },
+      {
+        "moveNumber": 12,
+        "move": "f3e5",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 25,
+          "score": {
+            "type": "cp",
+            "value": 72
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "c3"
+            },
+            {
+              "from": "b2",
+              "to": "c3"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b3",
+              "to": "c2"
+            },
+            {
+              "from": "f8",
+              "to": "e8"
+            },
+            {
+              "from": "c3",
+              "to": "c4"
+            },
+            {
+              "from": "e6",
+              "to": "f5"
+            },
+            {
+              "from": "c4",
+              "to": "d5"
+            },
+            {
+              "from": "d8",
+              "to": "d5"
+            },
+            {
+              "from": "c1",
+              "to": "f4"
+            },
+            {
+              "from": "e4",
+              "to": "d6"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 72
+        }
+      },
+      {
+        "moveNumber": 12,
+        "move": "f7e8",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 29,
+          "score": {
+            "type": "cp",
+            "value": 80
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "d6"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b7",
+              "to": "a6"
+            },
+            {
+              "from": "a5",
+              "to": "b3"
+            },
+            {
+              "from": "a1",
+              "to": "b1"
+            },
+            {
+              "from": "b3",
+              "to": "c5"
+            },
+            {
+              "from": "d4",
+              "to": "c5"
+            },
+            {
+              "from": "e4",
+              "to": "c5"
+            },
+            {
+              "from": "d3",
+              "to": "h7"
+            },
+            {
+              "from": "g8",
+              "to": "h7"
+            },
+            {
+              "from": "a6",
+              "to": "e2"
+            },
+            {
+              "from": "e6",
+              "to": "f5"
+            },
+            {
+              "from": "c1",
+              "to": "g5"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 80
+        }
+      },
+      {
+        "moveNumber": 13,
+        "move": "b3f7",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 33,
+          "score": {
+            "type": "cp",
+            "value": 77
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "d6"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b7",
+              "to": "b5"
+            },
+            {
+              "from": "c7",
+              "to": "c6"
+            },
+            {
+              "from": "b5",
+              "to": "a4"
+            },
+            {
+              "from": "a8",
+              "to": "b8"
+            },
+            {
+              "from": "b2",
+              "to": "b4"
+            },
+            {
+              "from": "e4",
+              "to": "c3"
+            },
+            {
+              "from": "a4",
+              "to": "a5"
+            },
+            {
+              "from": "d8",
+              "to": "a5"
+            },
+            {
+              "from": "b4",
+              "to": "a5"
+            },
+            {
+              "from": "h7",
+              "to": "h6"
+            },
+            {
+              "from": "h2",
+              "to": "h3"
+            },
+            {
+              "from": "b8",
+              "to": "b3"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "f8",
+              "to": "b8"
+            },
+            {
+              "from": "d3",
+              "to": "c2"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c1",
+              "to": "d2"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 77
+        }
+      },
+      {
+        "moveNumber": 13,
+        "move": "e8d8",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 33,
+          "score": {
+            "type": "cp",
+            "value": 81
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b7",
+              "to": "a6"
+            },
+            {
+              "from": "c7",
+              "to": "c5"
+            },
+            {
+              "from": "d3",
+              "to": "c2"
+            },
+            {
+              "from": "c5",
+              "to": "c4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            },
+            {
+              "from": "e4",
+              "to": "c3"
+            },
+            {
+              "from": "b2",
+              "to": "c3"
+            },
+            {
+              "from": "d8",
+              "to": "c7"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 81
+        }
+      },
+      {
+        "moveNumber": 14,
+        "move": "e5c6",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 36,
+          "score": {
+            "type": "cp",
+            "value": 80
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b7",
+              "to": "a6"
+            },
+            {
+              "from": "c7",
+              "to": "c5"
+            },
+            {
+              "from": "d3",
+              "to": "c2"
+            },
+            {
+              "from": "c5",
+              "to": "c4"
+            },
+            {
+              "from": "c2",
+              "to": "e4"
+            },
+            {
+              "from": "d5",
+              "to": "e4"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            },
+            {
+              "from": "a5",
+              "to": "b3"
+            },
+            {
+              "from": "e5",
+              "to": "c6"
+            },
+            {
+              "from": "d8",
+              "to": "d6"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            },
+            {
+              "from": "d6",
+              "to": "c7"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 80
+        }
+      },
+      {
+        "moveNumber": 14,
+        "move": "d8c6",
+        "player": "black",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 32,
+          "score": {
+            "type": "cp",
+            "value": 85
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "e7"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "a8",
+              "to": "b8"
+            },
+            {
+              "from": "a1",
+              "to": "c1"
+            },
+            {
+              "from": "g8",
+              "to": "h8"
+            },
+            {
+              "from": "c3",
+              "to": "e2"
+            },
+            {
+              "from": "f7",
+              "to": "f5"
+            },
+            {
+              "from": "f3",
+              "to": "e5"
+            },
+            {
+              "from": "c6",
+              "to": "e5"
+            },
+            {
+              "from": "d4",
+              "to": "e5"
+            },
+            {
+              "from": "d5",
+              "to": "d4"
+            },
+            {
+              "from": "b3",
+              "to": "e6"
+            },
+            {
+              "from": "d4",
+              "to": "e3"
+            },
+            {
+              "from": "d3",
+              "to": "e4"
+            },
+            {
+              "from": "e3",
+              "to": "f2"
+            },
+            {
+              "from": "f1",
+              "to": "f2"
+            },
+            {
+              "from": "f5",
+              "to": "e4"
+            },
+            {
+              "from": "f2",
+              "to": "f8"
+            },
+            {
+              "from": "e7",
+              "to": "f8"
+            },
+            {
+              "from": "e6",
+              "to": "f7"
+            },
+            {
+              "from": "d8",
+              "to": "d3"
+            },
+            {
+              "from": "f7",
+              "to": "c7"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 85
+        }
+      },
+      {
+        "moveNumber": 15,
+        "move": "f7e6",
+        "player": "white",
+        "fen": "r1bqk2r/pppp1ppp/2n5/8/1bBPn3/1QN2N2/PP3PPP/R1B1K2R b KQkq - 1 8",
+        "bestMove": {
+          "rank": 1,
+          "depth": 34,
+          "score": {
+            "type": "cp",
+            "value": 89
+          },
+          "moves": [
+            {
+              "from": "e8",
+              "to": "g8"
+            },
+            {
+              "from": "c4",
+              "to": "d3"
+            },
+            {
+              "from": "d7",
+              "to": "d5"
+            },
+            {
+              "from": "e1",
+              "to": "g1"
+            },
+            {
+              "from": "c8",
+              "to": "e6"
+            },
+            {
+              "from": "a2",
+              "to": "a3"
+            },
+            {
+              "from": "b4",
+              "to": "d6"
+            },
+            {
+              "from": "b3",
+              "to": "b7"
+            },
+            {
+              "from": "c6",
+              "to": "a5"
+            },
+            {
+              "from": "b7",
+              "to": "b5"
+            },
+            {
+              "from": "c7",
+              "to": "c6"
+            },
+            {
+              "from": "b5",
+              "to": "a4"
+            },
+            {
+              "from": "a8",
+              "to": "b8"
+            },
+            {
+              "from": "b2",
+              "to": "b4"
+            },
+            {
+              "from": "e4",
+              "to": "c3"
+            },
+            {
+              "from": "a4",
+              "to": "a5"
+            },
+            {
+              "from": "d8",
+              "to": "a5"
+            },
+            {
+              "from": "b4",
+              "to": "a5"
+            },
+            {
+              "from": "c3",
+              "to": "e4"
+            },
+            {
+              "from": "f1",
+              "to": "e1"
+            },
+            {
+              "from": "f7",
+              "to": "f5"
+            },
+            {
+              "from": "d3",
+              "to": "c2"
+            },
+            {
+              "from": "f8",
+              "to": "c8"
+            },
+            {
+              "from": "a1",
+              "to": "b1"
+            },
+            {
+              "from": "b8",
+              "to": "b1"
+            },
+            {
+              "from": "c2",
+              "to": "b1"
+            },
+            {
+              "from": "c6",
+              "to": "c5"
+            },
+            {
+              "from": "d4",
+              "to": "c5"
+            },
+            {
+              "from": "c8",
+              "to": "c5"
+            },
+            {
+              "from": "c1",
+              "to": "e3"
+            },
+            {
+              "from": "c5",
+              "to": "a5"
+            }
+          ],
+          "bestmove": "e8g8",
+          "ponder": "c4d3",
+          "classification": "book",
+          "evaluationDifference": 0
+        },
+        "accuracy": 0,
+        "centipawnLoss": 0,
+        "classification": "unknown",
+        "gamePhase": "middlegame",
+        "evaluation": {
+          "type": "cp",
+          "value": 89
+        }
+      }
+    ],
+    "endgame": []
+  }
+}

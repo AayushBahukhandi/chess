@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Match Analyzer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .tabs {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .tab {
+            padding: 15px 30px;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .tab.active {
+            border-bottom-color: #667eea;
+            color: #667eea;
+        }
+
+        .tab:hover {
+            background: #f8f9fa;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .input-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: transform 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+        }
+
+        .btn-success {
+            background: #28a745;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+        }
+
+        .results {
+            background: white;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .accuracy-bar {
+            background: #e9ecef;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+
+        .accuracy-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #28a745, #20c997);
+            transition: width 0.5s ease;
+        }
+
+        .moves-list {
+            max-height: 400px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .move-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+            transition: background 0.2s ease;
+        }
+
+        .move-item:hover {
+            background: #f8f9fa;
+        }
+
+        .move-item:last-child {
+            border-bottom: none;
+        }
+
+        .move-number {
+            font-weight: bold;
+            color: #667eea;
+            min-width: 40px;
+        }
+
+        .move-details {
+            flex: 1;
+            margin: 0 15px;
+        }
+
+        .move-accuracy {
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .accuracy-excellent { background: #d4edda; color: #155724; }
+        .accuracy-good { background: #d1ecf1; color: #0c5460; }
+        .accuracy-average { background: #fff3cd; color: #856404; }
+        .accuracy-poor { background: #f8d7da; color: #721c24; }
+        .accuracy-very-poor { background: #f5c6cb; color: #721c24; }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid #f5c6cb;
+        }
+
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid #c3e6cb;
+        }
+
+        .example-moves {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #2196f3;
+        }
+
+        .example-moves h4 {
+            margin-bottom: 10px;
+            color: #1976d2;
+        }
+
+        .example-moves code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+
+            .header {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .tabs {
+                flex-direction: column;
+            }
+
+            .tab {
+                text-align: center;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Chess Match Analyzer</h1>
+            <p>Analyze your chess games for accuracy, similar to Lichess analysis</p>
+        </div>
+
+        <div class="content">
+            <div class="tabs">
+                <div class="tab active" onclick="switchTab('game-analysis')">Game Analysis</div>
+                <div class="tab" onclick="switchTab('position-analysis')">Position Analysis</div>
+                <div class="tab" onclick="switchTab('move-validation')">Move Validation</div>
+            </div>
+
+            <!-- Game Analysis Tab -->
+            <div id="game-analysis" class="tab-content active">
+                <div class="input-section">
+                    <h3>Analyze Complete Game</h3>
+                    <p>Enter moves in coordinate notation (e.g., e2e4, d7d5)</p>
+                    
+                    <div class="example-moves">
+                        <h4>Example Game:</h4>
+                        <code>e2e4, e7e5, g1f3, b8c6, f1c4, f8c5, c2c3, g8f6</code>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="moves-input">Moves (comma-separated):</label>
+                        <textarea id="moves-input" rows="4" placeholder="e2e4, e7e5, g1f3, b8c6..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="initial-fen">Starting Position (FEN):</label>
+                        <input type="text" id="initial-fen" value="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="analysis-depth">Analysis Depth:</label>
+                        <select id="analysis-depth">
+                            <option value="10">10 (Fast)</option>
+                            <option value="15" selected>15 (Standard)</option>
+                            <option value="20">20 (Deep)</option>
+                            <option value="25">25 (Very Deep)</option>
+                        </select>
+                    </div>
+
+                    <button class="btn" onclick="analyzeGame()">Analyze Game</button>
+                    <button class="btn btn-secondary" onclick="loadExampleGame()">Load Example</button>
+                    <button class="btn btn-success" onclick="exportAnalysis()">Export Analysis</button>
+                </div>
+
+                <div id="game-results" class="results" style="display: none;">
+                    <!-- Results will be populated here -->
+                </div>
+            </div>
+
+            <!-- Position Analysis Tab -->
+            <div id="position-analysis" class="tab-content">
+                <div class="input-section">
+                    <h3>Analyze Single Position</h3>
+                    <p>Get engine analysis for a specific position</p>
+
+                    <div class="form-group">
+                        <label for="position-fen">Position (FEN):</label>
+                        <input type="text" id="position-fen" value="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="position-depth">Analysis Depth:</label>
+                        <select id="position-depth">
+                            <option value="10">10 (Fast)</option>
+                            <option value="15" selected>15 (Standard)</option>
+                            <option value="20">20 (Deep)</option>
+                        </select>
+                    </div>
+
+                    <button class="btn" onclick="analyzePosition()">Analyze Position</button>
+                </div>
+
+                <div id="position-results" class="results" style="display: none;">
+                    <!-- Position results will be populated here -->
+                </div>
+            </div>
+
+            <!-- Move Validation Tab -->
+            <div id="move-validation" class="tab-content">
+                <div class="input-section">
+                    <h3>Validate Move</h3>
+                    <p>Check if a move is legal in a given position</p>
+
+                    <div class="form-group">
+                        <label for="validation-fen">Position (FEN):</label>
+                        <input type="text" id="validation-fen" value="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="validation-move">Move:</label>
+                        <input type="text" id="validation-move" placeholder="e2e4">
+                    </div>
+
+                    <button class="btn" onclick="validateMove()">Validate Move</button>
+                </div>
+
+                <div id="validation-results" class="results" style="display: none;">
+                    <!-- Validation results will be populated here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:3001';
+        let currentAnalysis = null;
+
+        function switchTab(tabName) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all tabs
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected tab content
+            document.getElementById(tabName).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+
+        async function analyzeGame() {
+            const movesInput = document.getElementById('moves-input').value.trim();
+            const initialFen = document.getElementById('initial-fen').value.trim();
+            const depth = parseInt(document.getElementById('analysis-depth').value);
+
+            if (!movesInput) {
+                showError('Please enter moves to analyze');
+                return;
+            }
+
+            const moves = movesInput.split(',').map(move => move.trim()).filter(move => move);
+            
+            showLoading('game-results', 'Analyzing game... This may take a few minutes.');
+
+            try {
+                const response = await fetch(`${API_BASE}/analyze-game`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        moves: moves,
+                        initialFen: initialFen,
+                        depth: depth
+                    })
+                });
+
+                const data = await response.json();
+                
+                if (data.success) {
+                    currentAnalysis = data.analysis;
+                    displayGameResults(data.analysis, data.report);
+                } else {
+                    showError(data.error || 'Analysis failed');
+                }
+            } catch (error) {
+                showError('Failed to connect to analysis server. Make sure the server is running on port 3001.');
+            }
+        }
+
+        function displayGameResults(analysis, report) {
+            const resultsDiv = document.getElementById('game-results');
+            
+            const html = `
+                <h3>🎯 Game Analysis Results</h3>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">${analysis.summary.averageAccuracy.toFixed(1)}%</div>
+                        <div class="stat-label">Average Accuracy</div>
+                        <div class="accuracy-bar">
+                            <div class="accuracy-fill" style="width: ${analysis.summary.averageAccuracy}%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">${analysis.summary.whiteAccuracy.toFixed(1)}%</div>
+                        <div class="stat-label">White Accuracy</div>
+                        <div class="accuracy-bar">
+                            <div class="accuracy-fill" style="width: ${analysis.summary.whiteAccuracy}%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">${analysis.summary.blackAccuracy.toFixed(1)}%</div>
+                        <div class="stat-label">Black Accuracy</div>
+                        <div class="accuracy-bar">
+                            <div class="accuracy-fill" style="width: ${analysis.summary.blackAccuracy}%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">${analysis.summary.totalMoves}</div>
+                        <div class="stat-label">Total Moves</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">${analysis.summary.bestMoves}</div>
+                        <div class="stat-label">Best Moves</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">${analysis.summary.mistakes + analysis.summary.blunders}</div>
+                        <div class="stat-label">Mistakes & Blunders</div>
+                    </div>
+                </div>
+
+                <h4>📊 Game Phases</h4>
+                <div class="stats-grid">
+                    ${Object.entries(analysis.gamePhase).map(([phase, moves]) => {
+                        if (moves.length === 0) return '';
+                        const accuracy = moves.reduce((sum, m) => sum + m.accuracy, 0) / moves.length;
+                        return `
+                            <div class="stat-card">
+                                <div class="stat-value">${accuracy.toFixed(1)}%</div>
+                                <div class="stat-label">${phase.charAt(0).toUpperCase() + phase.slice(1)} (${moves.length} moves)</div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+
+                <h4>📝 Move-by-Move Analysis</h4>
+                <div class="moves-list">
+                    ${analysis.moves.map(move => {
+                        const accuracyClass = getAccuracyClass(move.accuracy);
+                        const emoji = getClassificationEmoji(move.classification);
+                        return `
+                            <div class="move-item">
+                                <div class="move-number">${move.moveNumber}.</div>
+                                <div class="move-details">
+                                    <strong>${move.move}</strong> (${move.player})
+                                    <br>
+                                    <small>${emoji} ${move.classification} • ${move.centipawnLoss} centipawns lost</small>
+                                </div>
+                                <div class="move-accuracy ${accuracyClass}">${move.accuracy.toFixed(1)}%</div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+
+                <h4>💡 Recommendations</h4>
+                <ul>
+                    ${report.recommendations.map(rec => `<li>${rec}</li>`).join('')}
+                </ul>
+            `;
+            
+            resultsDiv.innerHTML = html;
+            resultsDiv.style.display = 'block';
+        }
+
+        function getAccuracyClass(accuracy) {
+            if (accuracy >= 95) return 'accuracy-excellent';
+            if (accuracy >= 85) return 'accuracy-good';
+            if (accuracy >= 70) return 'accuracy-average';
+            if (accuracy >= 50) return 'accuracy-poor';
+            return 'accuracy-very-poor';
+        }
+
+        function getClassificationEmoji(classification) {
+            const emojis = {
+                book: '📚',
+                accurate: '✅',
+                good: '👍',
+                inaccurate: '⚠️',
+                mistake: '❌',
+                blunder: '💥'
+            };
+            return emojis[classification] || '❓';
+        }
+
+        async function analyzePosition() {
+            const fen = document.getElementById('position-fen').value.trim();
+            const depth = parseInt(document.getElementById('position-depth').value);
+
+            if (!fen) {
+                showError('Please enter a FEN position');
+                return;
+            }
+
+            showLoading('position-results', 'Analyzing position...');
+
+            try {
+                const response = await fetch(`${API_BASE}/analyze-position`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        fen: fen,
+                        depth: depth,
+                        numMoves: 5
+                    })
+                });
+
+                const data = await response.json();
+                
+                if (data.success) {
+                    displayPositionResults(data.analysis);
+                } else {
+                    showError(data.error || 'Position analysis failed');
+                }
+            } catch (error) {
+                showError('Failed to connect to analysis server');
+            }
+        }
+
+        function displayPositionResults(analysis) {
+            const resultsDiv = document.getElementById('position-results');
+            
+            const html = `
+                <h3>🎯 Position Analysis</h3>
+                <p><strong>FEN:</strong> ${analysis.fen || 'Current position'}</p>
+                
+                <h4>📊 Top Moves</h4>
+                <div class="moves-list">
+                    ${analysis.moves.map((move, index) => {
+                        const emoji = getClassificationEmoji(move.classification);
+                        return `
+                            <div class="move-item">
+                                <div class="move-number">${index + 1}.</div>
+                                <div class="move-details">
+                                    <strong>${move.move}</strong>
+                                    <br>
+                                    <small>${emoji} ${move.classification} • ${move.score.formatted}</small>
+                                </div>
+                                <div class="move-accuracy ${getAccuracyClass(move.accuracy || 100)}">
+                                    ${move.accuracy ? move.accuracy.toFixed(1) + '%' : 'Best'}
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+            
+            resultsDiv.innerHTML = html;
+            resultsDiv.style.display = 'block';
+        }
+
+        async function validateMove() {
+            const fen = document.getElementById('validation-fen').value.trim();
+            const move = document.getElementById('validation-move').value.trim();
+
+            if (!fen || !move) {
+                showError('Please enter both FEN and move');
+                return;
+            }
+
+            showLoading('validation-results', 'Validating move...');
+
+            try {
+                const response = await fetch(`${API_BASE}/validate-move`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        fen: fen,
+                        move: move
+                    })
+                });
+
+                const data = await response.json();
+                
+                if (data.success) {
+                    displayValidationResults(data);
+                } else {
+                    showError(data.error || 'Move validation failed');
+                }
+            } catch (error) {
+                showError('Failed to connect to analysis server');
+            }
+        }
+
+        function displayValidationResults(data) {
+            const resultsDiv = document.getElementById('validation-results');
+            
+            const html = `
+                <h3>🎯 Move Validation</h3>
+                <div class="${data.valid ? 'success' : 'error'}">
+                    <strong>${data.valid ? '✅ Valid Move' : '❌ Invalid Move'}</strong>
+                    ${data.error ? `<br>${data.error}` : ''}
+                </div>
+                
+                ${data.parsed ? `
+                    <h4>📝 Parsed Move</h4>
+                    <p><strong>From:</strong> ${String.fromCharCode(97 + data.parsed.from.col)}${8 - data.parsed.from.row}</p>
+                    <p><strong>To:</strong> ${String.fromCharCode(97 + data.parsed.to.col)}${8 - data.parsed.to.row}</p>
+                ` : ''}
+            `;
+            
+            resultsDiv.innerHTML = html;
+            resultsDiv.style.display = 'block';
+        }
+
+        function loadExampleGame() {
+            const exampleMoves = 'e2e4, e7e5, g1f3, b8c6, f1c4, f8c5, c2c3, g8f6, d2d4, e5d4, c3d4, c5b4';
+            document.getElementById('moves-input').value = exampleMoves;
+        }
+
+        async function exportAnalysis() {
+            if (!currentAnalysis) {
+                showError('No analysis to export');
+                return;
+            }
+
+            try {
+                const response = await fetch(`${API_BASE}/export-analysis`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        analysis: currentAnalysis,
+                        filename: 'game-analysis.json'
+                    })
+                });
+
+                const data = await response.json();
+                
+                if (data.success) {
+                    showSuccess('Analysis exported successfully!');
+                } else {
+                    showError(data.error || 'Export failed');
+                }
+            } catch (error) {
+                showError('Failed to export analysis');
+            }
+        }
+
+        function showLoading(elementId, message) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>${message}</p>
+                </div>
+            `;
+            element.style.display = 'block';
+        }
+
+        function showError(message) {
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'error';
+            errorDiv.textContent = message;
+            
+            // Remove any existing error messages
+            document.querySelectorAll('.error').forEach(el => el.remove());
+            
+            // Add the new error message at the top of the content
+            document.querySelector('.content').insertBefore(errorDiv, document.querySelector('.content').firstChild);
+            
+            // Auto-remove after 5 seconds
+            setTimeout(() => errorDiv.remove(), 5000);
+        }
+
+        function showSuccess(message) {
+            const successDiv = document.createElement('div');
+            successDiv.className = 'success';
+            successDiv.textContent = message;
+            
+            // Remove any existing success messages
+            document.querySelectorAll('.success').forEach(el => el.remove());
+            
+            // Add the new success message at the top of the content
+            document.querySelector('.content').insertBefore(successDiv, document.querySelector('.content').firstChild);
+            
+            // Auto-remove after 5 seconds
+            setTimeout(() => successDiv.remove(), 5000);
+        }
+
+        // Initialize the analyzer when the page loads
+        window.addEventListener('load', async () => {
+            try {
+                await fetch(`${API_BASE}/initialize`, { method: 'POST' });
+                console.log('Analyzer initialized');
+            } catch (error) {
+                console.error('Failed to initialize analyzer:', error);
+            }
+        });
+    </script>
+</body>
+</html> 

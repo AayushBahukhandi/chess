@@ -1,0 +1,40 @@
+{
+  "name": "chess-stockfish",
+  "version": "1.0.0",
+  "description": "Chess game with Stockfish API integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "stockfish": "node server-stockfish.js",
+    "stockfish-dev": "nodemon server-stockfish.js",
+    "enhanced": "node server-enhanced.js",
+    "enhanced-dev": "nodemon server-enhanced.js",
+    "match-analysis": "node match-analysis-web.js",
+    "match-analysis-dev": "nodemon match-analysis-web.js",
+    "all": "concurrently \"npm run enhanced\" \"npm run stockfish\"",
+    "all-dev": "concurrently \"npm run enhanced-dev\" \"npm run stockfish-dev\"",
+    "full": "concurrently \"npm run enhanced\" \"npm run stockfish\" \"npm start\"",
+    "full-dev": "concurrently \"npm run enhanced-dev\" \"npm run stockfish-dev\" \"npm run dev\"",
+    "launch": "node start.js",
+    "launch-all": "concurrently \"npm run enhanced\" \"npm run stockfish\" \"npm run match-analysis\" \"npm start\"",
+    "launch-all-dev": "concurrently \"npm run enhanced-dev\" \"npm run stockfish-dev\" \"npm run match-analysis-dev\" \"npm run dev\""
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "readline": "^1.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "chess",
+    "stockfish",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT"
+}
